@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGI終末時計 | Doomsday Clock</title>
+  <meta name="description" content="サム・アルトマンの発言をもとに、2028年3月をターゲットにしたAGI終末時計" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@300;400;500;700;800&family=Amita:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="hero-visual">
+    <video class="hero-video" autoplay muted loop playsinline src="https://weel.co.jp/wp-content/uploads/2024/01/5080575_Maze_Labyrinth_Tunnel_1920x1080.mp4"></video>
+    <div class="hero-layer">
+      <div class="hero-content">
+        <h1>AGI終末時計</h1>
+        <p class="hero-en">Doomsday Clock</p>
+        <p class="hero-desc">
+          AGIとは、汎用型人工知能のこと。人間が実現可能な知的作業の多くを
+          理解・学習・実行できるとされる次世代AIです。
+        </p>
+        <p class="target-line">
+          ターゲット日時（JST）:
+          <time id="targetLabel"></time>
+        </p>
+        <button id="soundToggle" class="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="countdown-section">
+      <div class="countdown-inner">
+        <div class="countdown-grid" aria-live="polite" aria-atomic="true">
+          <article class="cd-box">
+            <span id="daysValue">00</span>
+            <p>Days</p>
+          </article>
+          <article class="cd-box">
+            <span id="hoursValue">00</span>
+            <p>Hours</p>
+          </article>
+          <article class="cd-box">
+            <span id="minutesValue">00</span>
+            <p>Minutes</p>
+          </article>
+          <article class="cd-box">
+            <span id="secondsValue">00</span>
+            <p>Seconds</p>
+          </article>
+        </div>
+
+        <p class="assumption-note">
+          ※残り日数は、サム・アルトマンの発言をもとに
+          「2028年3月にAGI到来」と仮定したもの
+        </p>
+
+        <p class="calendar-line">
+          年月日換算（JST）:
+          <strong id="calendarDiff">0年 0ヶ月 0日</strong>
+        </p>
+
+        <div class="meta-line">
+          <p id="statusLabel">カウントダウン中...</p>
+          <div class="progress-track" role="progressbar" aria-label="countdown progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progressBar" class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="altman-section">
+      <div class="altman-inner">
+        <h2>サム・アルトマン発言ベースの仮説</h2>
+        <p>
+          サム・アルトマンは、AGIが多くの人の想定より早い可能性を示唆しており、
+          このページではその見立てを「2028年3月」という固定日時に落とし込んで可視化しています。
+        </p>
+        <div class="quote-card">
+          <p class="quote-head">発言要旨</p>
+          <p class="quote-text">
+            AGIは遠い未来ではなく、実装と社会適応の速度次第で想定より早く現実になる可能性がある。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/audio.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

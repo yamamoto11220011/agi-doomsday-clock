@@ -1,0 +1,350 @@
+:root {
+  --bg: #000;
+  --fg: #fff;
+  --muted: rgba(255, 255, 255, 0.74);
+  --line: rgba(255, 255, 255, 0.22);
+  --line-soft: rgba(255, 255, 255, 0.12);
+  --accent: #f0514f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'M PLUS 1', sans-serif;
+  line-height: 1.6;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: min(72vh, 760px);
+  overflow: hidden;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-layer {
+  position: relative;
+  z-index: 1;
+  min-height: inherit;
+  display: grid;
+  place-items: center;
+  padding: 60px 22px;
+  background:
+    radial-gradient(circle at center, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.75) 70%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.78));
+}
+
+.hero-content {
+  width: min(980px, 100%);
+  text-align: center;
+}
+
+.hero-content h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(44px, 9.2vw, 90px);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  font-weight: 800;
+}
+
+.hero-en {
+  margin: 6px 0 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: 'Amita', cursive;
+  font-size: clamp(34px, 7.2vw, 66px);
+  line-height: 1.05;
+}
+
+.hero-desc {
+  margin: 20px auto 0;
+  width: min(800px, 100%);
+  color: var(--muted);
+  font-size: clamp(15px, 2.2vw, 18px);
+}
+
+.target-line {
+  margin: 18px 0 0;
+  color: #fff;
+  font-size: clamp(14px, 2.1vw, 17px);
+}
+
+.target-line time {
+  display: inline-block;
+  margin-left: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.sound-toggle {
+  margin-top: 20px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.sound-toggle:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.sound-toggle.is-on {
+  border-color: rgba(240, 81, 79, 0.9);
+  background: rgba(240, 81, 79, 0.14);
+}
+
+.countdown-section {
+  background: #000;
+  padding: 38px 20px 50px;
+}
+
+.countdown-inner {
+  width: min(1040px, 100%);
+  margin: 0 auto;
+}
+
+.countdown-grid {
+  width: min(720px, 100%);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cd-box {
+  position: relative;
+  width: 158px;
+  min-height: 128px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-align: center;
+  display: grid;
+  place-content: center;
+  background-image: linear-gradient(127deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.08));
+}
+
+.cd-box + .cd-box {
+  margin-left: 28px;
+}
+
+.cd-box + .cd-box::before {
+  content: ':';
+  position: absolute;
+  right: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-52%);
+  color: rgba(255, 255, 255, 0.4);
+  font-family: 'Amita', cursive;
+  font-size: 42px;
+}
+
+.cd-box span {
+  display: block;
+  color: #fff;
+  font-size: clamp(38px, 5vw, 52px);
+  line-height: 1;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-box p {
+  margin: 8px 0 0;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.assumption-note {
+  margin: 18px auto 0;
+  width: min(740px, 100%);
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  font-size: 14px;
+}
+
+.calendar-line {
+  margin: 10px auto 0;
+  width: min(740px, 100%);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 16px;
+}
+
+.calendar-line strong {
+  color: #fff;
+  margin-left: 4px;
+}
+
+.meta-line {
+  margin: 18px auto 0;
+  width: min(740px, 100%);
+}
+
+.meta-line p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d64d4b 0%, #f1814f 100%);
+  box-shadow: 0 0 20px rgba(248, 97, 76, 0.5);
+  transition: width 0.25s ease;
+}
+
+.altman-section {
+  position: relative;
+  padding: 62px 20px 70px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+    url("https://weel.co.jp/wp-content/uploads/2024/01/mes_bg.png") center/cover no-repeat fixed;
+}
+
+.altman-inner {
+  width: min(940px, 100%);
+  margin: 0 auto;
+}
+
+.altman-inner h2 {
+  margin: 0 0 14px;
+  text-align: center;
+  color: #fff;
+  font-size: clamp(28px, 4.2vw, 42px);
+  line-height: 1.2;
+}
+
+.altman-inner > p {
+  margin: 0 auto;
+  width: min(780px, 100%);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 17px;
+}
+
+.quote-card {
+  margin: 24px auto 0;
+  width: min(760px, 100%);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(4px);
+}
+
+.quote-head {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.quote-text {
+  margin: 6px 0 0;
+  color: #fff;
+  font-size: clamp(18px, 2.9vw, 26px);
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .cd-box {
+    width: 132px;
+    min-height: 112px;
+  }
+
+  .cd-box + .cd-box {
+    margin-left: 20px;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-content h1 {
+    letter-spacing: 0.02em;
+  }
+
+  .countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .cd-box {
+    width: 100%;
+    min-height: 108px;
+  }
+
+  .cd-box + .cd-box {
+    margin-left: 0;
+  }
+
+  .cd-box + .cd-box::before {
+    display: none;
+  }
+
+  .cd-box p {
+    font-size: 15px;
+  }
+
+  .assumption-note,
+  .calendar-line,
+  .meta-line p {
+    text-align: left;
+  }
+
+  .assumption-note,
+  .calendar-line,
+  .meta-line {
+    width: min(540px, 100%);
+  }
+
+  .altman-section {
+    background-attachment: scroll;
+  }
+
+  .altman-inner > p {
+    text-align: left;
+    font-size: 16px;
+  }
+}
