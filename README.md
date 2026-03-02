@@ -1,19 +1,16 @@
-# AGI Doomsday Clock
+# ⏳ AGI Doomsday Clock (agi-doomsday-clock)
 
-`2028-03-01 00:00:00 JST` をターゲットに固定した新規カウントダウンサイトです。
+### 🎯 What is it?
+A simple, elegant countdown timer ticking towards the estimated arrival of Artificial General Intelligence (AGI), targeted at `2028-03-01 00:00:00 JST`.
 
-## Run
+### ✨ Features
+- **Minimalist Web App**: Built with pure HTML/JS for extremely fast loading.
+- **Configurable Target**: Easily modify the configuration file to switch between prediction horizons.
+- **Timezone Aware**: Accurately counts down to JST specific times.
 
-```bash
-cd /Users/yamamotonaoya/Documents/agi-doomsday-clock
-python3 -m http.server 4173
-```
+### 🔗 Where to try
+- **Live Demo**: [Check About section for Live URL]
 
-ブラウザで `http://localhost:4173` を開いて確認できます。
+---
 
-## Target switch
-
-`/Users/yamamotonaoya/Documents/agi-doomsday-clock/js/main.js` の `TARGET_ISO` を変更してください。
-
-- A: `2028-03-01T00:00:00+09:00`
-- B: `2028-03-31T23:59:59.999+09:00`
+*(To run locally, simply start an HTTP server in this directory, e.g. `python3 -m http.server 4173` and open `http://localhost:4173`)*
